@@ -108,4 +108,34 @@ If you'd like, I can also:
 - Add a small `Makefile` target examples for running locally.
 - Create a `README` section with environment variable examples copied into an `.env.example` file.
 
+
+### Keycloak client setup (quick steps)
+
+1. Open Keycloak admin console: http://localhost:8180  
+2. Login with: `admin` / `admin`  
+3. Go to Clients → Create client:
+  - Client ID: `auth-service`
+  - Access type / Client authentication: enable client authentication (confidential client)
+  - Authorization: OFF  
+  - Click Next / Save
+4. Enable authentication flows:
+  - Standard Flow (on)
+  - Direct Access Grants (required for password login) (on)
+  - Service Accounts Roles (optional — enable if using client credentials)
+5. Open the Credentials tab for the client and copy the Client Secret.
+6. Update your docker-compose or environment with the copied secret, for example:
+
+```yaml
+environment:
+  - KEYCLOAK_URL=http://localhost:8180
+  - KEYCLOAK_REALM=master
+  - KEYCLOAK_CLIENT=auth-service
+  - KEYCLOAK_SECRET="your-copied-secret-here"
+```
+
+Notes:
+- Using a confidential client with client authentication lets the service exchange credentials securely.  
+- If you only use browser-based flows, a public client may be appropriate (no secret).
+- Restart the stack after changing environment variables so the service picks up the new secret.
+
 File created: `README.md`
