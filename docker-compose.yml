@@ -21,7 +21,7 @@ services:
       KEYCLOAK_URL: "http://keycloak:8080"
       KEYCLOAK_REALM: "master"
       KEYCLOAK_CLIENT: "auth-service"
-      KEYCLOAK_SECRET: ""
+      KEYCLOAK_SECRET: "KmjTq5WbP6tm61ItQdSvaw64ntyEebAr"
     networks:
       - website
     depends_on:
