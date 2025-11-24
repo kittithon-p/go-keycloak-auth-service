@@ -6,9 +6,9 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	"github.com/yourusername/keycloak-auth-service/internal/database"
-	"github.com/yourusername/keycloak-auth-service/internal/models"
-	"github.com/yourusername/keycloak-auth-service/pkg/keycloak"
+	"github.com/kittithon-p/go-keycloak-auth-service/internal/database"
+	"github.com/kittithon-p/go-keycloak-auth-service/internal/models"
+	"github.com/kittithon-p/go-keycloak-auth-service/pkg/keycloak"
 	"go.mongodb.org/mongo-driver/bson"
 	"go.mongodb.org/mongo-driver/bson/primitive"
 	"go.mongodb.org/mongo-driver/mongo"

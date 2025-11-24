@@ -7,8 +7,8 @@ import (
 
 	"github.com/gin-gonic/gin"
 	"github.com/golang-jwt/jwt/v5"
-	"github.com/yourusername/keycloak-auth-service/internal/models"
-	"github.com/yourusername/keycloak-auth-service/pkg/keycloak"
+	"github.com/kittithon-p/go-keycloak-auth-service/internal/models"
+	"github.com/kittithon-p/go-keycloak-auth-service/pkg/keycloak"
 )
 
 type AuthMiddleware struct {

@@ -6,12 +6,12 @@ import (
 	"github.com/gin-gonic/gin"
 	swaggerFiles "github.com/swaggo/files"
 	ginSwagger "github.com/swaggo/gin-swagger"
-	"github.com/yourusername/keycloak-auth-service/internal/config"
-	"github.com/yourusername/keycloak-auth-service/internal/database"
-	"github.com/yourusername/keycloak-auth-service/internal/handlers"
-	"github.com/yourusername/keycloak-auth-service/internal/middleware"
-	"github.com/yourusername/keycloak-auth-service/pkg/keycloak"
-	_ "github.com/yourusername/keycloak-auth-service/docs"
+	"github.com/kittithon-p/go-keycloak-auth-service/internal/config"
+	"github.com/kittithon-p/go-keycloak-auth-service/internal/database"
+	"github.com/kittithon-p/go-keycloak-auth-service/internal/handlers"
+	"github.com/kittithon-p/go-keycloak-auth-service/internal/middleware"
+	"github.com/kittithon-p/go-keycloak-auth-service/pkg/keycloak"
+	_ "github.com/kittithon-p/go-keycloak-auth-service/docs"
 )
 
 // @title Keycloak Auth Service API
